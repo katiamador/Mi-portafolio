@@ -1,0 +1,116 @@
+.proyectos{
+    text-align: center;
+    padding-bottom: 20px;
+    padding-top: 50px;
+}
+
+.proyectos2{
+    text-align: center;
+    padding-bottom: 100px;
+    padding-top: 100px;
+}
+
+
+.color_blanco{
+    color: aliceblue;
+}
+
+.centrado{
+    text-align: center;
+}
+
+.proyectos{
+    text-align: center;
+    padding-bottom: 20px;
+    padding-top: 50px;
+}
+
+.backgroundeader{
+    background-color: #FC635D;
+}
+
+.background2{
+    background-color: #F75956;
+}
+
+.sobre{
+    padding-bottom: 50px;
+    padding-top: 50px;
+}
+
+.separar{
+    padding-bottom: 20px;
+}
+
+.servicios{
+    background-color: #F75956;
+    padding-bottom: 50px;
+    padding-top: 50px;
+
+}
+
+.pseparar{
+    padding-bottom: 50px;
+    padding-top: 50px;
+}
+
+.footer{
+    padding: 20px 0px;
+}
+
+.cont{
+   
+    padding-top: 20px
+
+}
+
+.cont2{
+    background-color: #FC635D;
+}
+
+.img{
+    width: 500px; height: 500px;
+}
+
+.sombra{
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.titillium-web-extralight {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.titillium-web-bold {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.titillium-web-black {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.backbody{
+    background-color: coral;
+}
+
+.fotofondo{
+    background-image: url('path/to/your/image.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+            background-color: #cccccc; 
+}
+
+.body{
+    background-color: #f8e1e0;
+}
+
+.textleft{
+    text-align: left;
+}
+
